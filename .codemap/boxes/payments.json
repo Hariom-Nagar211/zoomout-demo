@@ -1,0 +1,20 @@
+{
+  "id": "payments",
+  "parent": "shop-api",
+  "kind": "module",
+  "name": {
+    "value": "Payments",
+    "setBy": "ai"
+  },
+  "description": {
+    "value": "Charges the shopper's card for an order and records the payment.",
+    "setBy": "ai"
+  },
+  "files": [
+    {
+      "pattern": "backend/app/payments/**",
+      "setBy": "ai"
+    }
+  ],
+  "inferredEdges": []
+}

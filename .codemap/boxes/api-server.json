@@ -1,0 +1,24 @@
+{
+  "id": "api-server",
+  "parent": "shop-api",
+  "kind": "module",
+  "name": {
+    "value": "API Server",
+    "setBy": "ai"
+  },
+  "description": {
+    "value": "Starts the backend and connects the products, orders and payments routes.",
+    "setBy": "ai"
+  },
+  "files": [
+    {
+      "pattern": "backend/app/main.py",
+      "setBy": "ai"
+    },
+    {
+      "pattern": "backend/app/__init__.py",
+      "setBy": "ai"
+    }
+  ],
+  "inferredEdges": []
+}

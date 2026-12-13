@@ -1,0 +1,20 @@
+{
+  "id": "products",
+  "parent": "shop-api",
+  "kind": "module",
+  "name": {
+    "value": "Products",
+    "setBy": "ai"
+  },
+  "description": {
+    "value": "Lists the products for sale and keeps their stock up to date.",
+    "setBy": "ai"
+  },
+  "files": [
+    {
+      "pattern": "backend/app/products/**",
+      "setBy": "ai"
+    }
+  ],
+  "inferredEdges": []
+}

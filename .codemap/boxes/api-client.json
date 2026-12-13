@@ -1,0 +1,24 @@
+{
+  "id": "api-client",
+  "parent": "storefront",
+  "kind": "module",
+  "name": {
+    "value": "API Client",
+    "setBy": "ai"
+  },
+  "description": {
+    "value": "Sends the pages' requests to the shop's backend and describes the data it returns.",
+    "setBy": "ai"
+  },
+  "files": [
+    {
+      "pattern": "frontend/src/api/**",
+      "setBy": "ai"
+    },
+    {
+      "pattern": "frontend/vite.config.ts",
+      "setBy": "ai"
+    }
+  ],
+  "inferredEdges": []
+}

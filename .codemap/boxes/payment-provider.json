@@ -1,0 +1,20 @@
+{
+  "id": "payment-provider",
+  "parent": "app",
+  "kind": "area",
+  "name": {
+    "value": "Payment Provider",
+    "setBy": "ai"
+  },
+  "description": {
+    "value": "Talks to PayGate, the outside card payment service.",
+    "setBy": "ai"
+  },
+  "files": [
+    {
+      "pattern": "backend/app/payments/provider.py",
+      "setBy": "ai"
+    }
+  ],
+  "inferredEdges": []
+}

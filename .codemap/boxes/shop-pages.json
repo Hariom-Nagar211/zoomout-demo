@@ -1,0 +1,24 @@
+{
+  "id": "shop-pages",
+  "parent": "storefront",
+  "kind": "module",
+  "name": {
+    "value": "Shop Pages",
+    "setBy": "ai"
+  },
+  "description": {
+    "value": "The product, cart, checkout and order pages, and which one shows for each address.",
+    "setBy": "ai"
+  },
+  "files": [
+    {
+      "pattern": "frontend/src/pages/**",
+      "setBy": "ai"
+    },
+    {
+      "pattern": "frontend/src/main.ts",
+      "setBy": "ai"
+    }
+  ],
+  "inferredEdges": []
+}

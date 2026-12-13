@@ -1,0 +1,20 @@
+{
+  "id": "cart",
+  "parent": "storefront",
+  "kind": "module",
+  "name": {
+    "value": "Cart",
+    "setBy": "ai"
+  },
+  "description": {
+    "value": "Keeps the shopper's cart in the browser and adds up its total.",
+    "setBy": "ai"
+  },
+  "files": [
+    {
+      "pattern": "frontend/src/cart/**",
+      "setBy": "ai"
+    }
+  ],
+  "inferredEdges": []
+}

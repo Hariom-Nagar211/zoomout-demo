@@ -1,0 +1,15 @@
+{
+  "id": "app",
+  "parent": null,
+  "kind": "app",
+  "name": {
+    "value": "Corner Shop",
+    "setBy": "ai"
+  },
+  "description": {
+    "value": "A small online store where people browse products, place orders and pay by card.",
+    "setBy": "ai"
+  },
+  "files": [],
+  "inferredEdges": []
+}

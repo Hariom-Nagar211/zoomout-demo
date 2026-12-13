@@ -1,0 +1,15 @@
+{
+  "id": "shop-api",
+  "parent": "app",
+  "kind": "area",
+  "name": {
+    "value": "Shop API",
+    "setBy": "ai"
+  },
+  "description": {
+    "value": "The backend that lists products, takes orders and collects payments.",
+    "setBy": "ai"
+  },
+  "files": [],
+  "inferredEdges": []
+}

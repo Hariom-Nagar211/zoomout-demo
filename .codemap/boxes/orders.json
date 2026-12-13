@@ -1,0 +1,20 @@
+{
+  "id": "orders",
+  "parent": "shop-api",
+  "kind": "module",
+  "name": {
+    "value": "Orders",
+    "setBy": "ai"
+  },
+  "description": {
+    "value": "Turns a cart into an order, prices it, and tracks whether it is paid.",
+    "setBy": "ai"
+  },
+  "files": [
+    {
+      "pattern": "backend/app/orders/**",
+      "setBy": "ai"
+    }
+  ],
+  "inferredEdges": []
+}

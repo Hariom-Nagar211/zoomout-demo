@@ -1,0 +1,20 @@
+{
+  "id": "database",
+  "parent": "app",
+  "kind": "area",
+  "name": {
+    "value": "Database",
+    "setBy": "ai"
+  },
+  "description": {
+    "value": "Stores products, orders and payments in a local SQLite file.",
+    "setBy": "ai"
+  },
+  "files": [
+    {
+      "pattern": "backend/app/db/**",
+      "setBy": "ai"
+    }
+  ],
+  "inferredEdges": []
+}

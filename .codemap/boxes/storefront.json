@@ -1,0 +1,15 @@
+{
+  "id": "storefront",
+  "parent": "app",
+  "kind": "area",
+  "name": {
+    "value": "Storefront",
+    "setBy": "ai"
+  },
+  "description": {
+    "value": "The web pages shoppers use to browse, fill a cart, check out and see their orders.",
+    "setBy": "ai"
+  },
+  "files": [],
+  "inferredEdges": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ui-components",
+  "parent": "storefront",
+  "kind": "module",
+  "name": {
+    "value": "UI Components",
+    "setBy": "ai"
+  },
+  "description": {
+    "value": "Reusable pieces of the pages: product cards, prices and the cart badge.",
+    "setBy": "ai"
+  },
+  "files": [
+    {
+      "pattern": "frontend/src/components/**",
+      "setBy": "ai"
+    }
+  ],
+  "inferredEdges": []
+}
